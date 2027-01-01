@@ -1,0 +1,61 @@
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Nguyen Mau Dung: actuarial science and data analytics, class of 2027"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SOA_Exam_P-passed_Nov_2026_(preliminary)-2ea44f?style=flat-square" alt="SOA Exam P passed, preliminary"/>
+  <img src="https://img.shields.io/badge/next-Exam_FM-0e75b6?style=flat-square" alt="Next exam: FM"/>
+  <a href="https://www.linkedin.com/in/dung-mau-nguyen"><img src="https://img.shields.io/badge/LinkedIn-dung--mau--nguyen-0A66C2?style=flat-square" alt="LinkedIn"/></a>
+  <a href="mailto:nguyenmaudung79@gmail.com"><img src="https://img.shields.io/badge/email-nguyenmaudung79%40gmail.com-EA4335?style=flat-square" alt="Email"/></a>
+</p>
+
+I'm **Dung (Daniel)**, a senior at Vinschool Central Park in Ho Chi Minh City, applying to study
+**actuarial science and data analytics** in the U.S. from Fall 2027. I like turning uncertain money
+questions into models that can be checked.
+
+- 🎲 Passed **SOA Exam P** on 4 Nov 2026 (preliminary result)
+- 💼 Data Analyst Intern (part-time) at **EON TECH**, since Dec 2026
+- 🏀 Basketball captain: MVP, National Youth & University Championship; VBA U16 3×3 national champion
+
+## 🚀 Projects
+
+| | What it does | Links |
+|---|---|---|
+| **📊 FinHub Tracker** | Plans U.S. college costs from abroad: an application-year budget, then a four-year funding model stress-tested on simulated markets to size the extra margin needed for 90% confidence. | [live](https://finhubtracker-maudung.vercel.app) · [code](https://github.com/nguyenmaudung/finhub-tracker) · [the math](https://github.com/nguyenmaudung/finhub-tracker/blob/main/DERIVATION.md) |
+| **🧮 MathForge** | SAT/AP math practice around a diagnose → practice → review loop, with worked solutions and a Digital-SAT-style mock test. Mastery estimates borrow from actuarial credibility theory. | [live](https://mathforge-blush.vercel.app) · [code](https://github.com/nguyenmaudung/mathforge) · [method](https://mathforge-blush.vercel.app/method) |
+| **⠿ BrailleGuard AI** | AI-JAM US 2026: **9th of 840 entries** from 41 countries, **Silver Award (Healthcare)**. My idea; I led a team of three, building with AI tools. Checks Braille on medicine packaging; unreadable photos go to human review. MVP with a simulated inference engine. | [code](https://github.com/nguyenmaudung/braille-ai-jam-2026) |
+
+**Building now:** auto-insurance pure premium (GLM & Tweedie, French motor data) · Schedule P loss
+reserving warehouse (chain ladder, Mack, bootstrap, hindsight backtest) · Treasury yield-curve ALM
+(bootstrapping, duration, immunization).
+
+## 🧾 How I build with AI
+
+On the three projects above: real question → decide what "right" means → AI writes it → I run it and
+send it back → check against hand-worked answers → write down what went wrong.
+
+> I use AI the way an actuary uses a model: as a tool whose output is checked, not trusted.
+
+<details>
+<summary><b>Two mistakes these checks caught</b></summary>
+
+- FinHub's README once said 90% confidence costs **12%** more; the app said about 40%. The 12% came
+  from old inputs that were never recomputed. A test now guards it.
+  ([details](https://github.com/nguyenmaudung/finhub-tracker/blob/main/POSTMORTEM.md#mrm-001--published-risk-margin-understated-by-a-factor-of-three))
+- A test expected an IRR of 0.1289 for cash flows −1000, +500, +700; the code gave 0.1232. Solving
+  700v² + 500v − 1000 = 0 gives i ≈ 0.1232, so the test was wrong, not the code.
+  ([details](https://github.com/nguyenmaudung/finhub-tracker/blob/main/POSTMORTEM.md#mrm-004--validation-oracle-was-itself-incorrect))
+
+</details>
+
+## 🛠️ Toolkit
+
+**Math:** probability (Exam P) · calculus · statistics · AP Calculus BC, Statistics, Micro and Macro
+(exams May 2027)
+
+**Used in projects:**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
