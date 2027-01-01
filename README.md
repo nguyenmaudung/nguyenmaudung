@@ -59,7 +59,7 @@ questions into models that can be checked.
 <td width="50%" valign="top">
 <a href="https://nguyenmaudung-brailleguard.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/brailleguard.jpg" width="100%" alt="BrailleGuard AI: chart"/></a>
 <h3>⠿ BrailleGuard AI</h3>
-<p>AI-JAM US 2026: <b>9th of 840 entries</b> from 41 countries, <b>Silver Award (Healthcare)</b>. My idea; I led a team of three, building with AI tools. Checks Braille on medicine packaging; unreadable photos go to human review. MVP with a simulated inference engine.</p>
+<p>AI-JAM US 2026: <b>9th of 840 entries</b> from 41 countries, <b>Silver Award (Healthcare)</b>. My idea; I led a team of three, building with AI tools. A prototype for checking the braille on medicine boxes. MVP with simulated inference: there is no trained model yet, and uploaded photos are never passed automatically.</p>
 <p><a href="https://nguyenmaudung-brailleguard.streamlit.app">app</a> · <a href="https://github.com/nguyenmaudung/braille-ai-jam-2026">code</a></p>
 </td>
 </tr>
