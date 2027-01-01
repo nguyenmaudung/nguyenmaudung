@@ -21,18 +21,21 @@ questions into models that can be checked.
 
 | | What it does | Links |
 |---|---|---|
-| **📊&nbsp;FinHub&nbsp;Tracker** | Plans U.S. college costs from abroad: an application-year budget, then a four-year funding model stress-tested on simulated markets to size the extra margin needed for 90% confidence. | [live](https://finhubtracker-maudung.vercel.app) · [code](https://github.com/nguyenmaudung/finhub-tracker) · [the math](https://github.com/nguyenmaudung/finhub-tracker/blob/main/DERIVATION.md) |
+| **🧬&nbsp;Life&nbsp;mortality&nbsp;&amp;&nbsp;profit&nbsp;test** | Lee–Carter projection on U.S. life tables 1997–2023: premiums, reserves, a term-insurance profit test (also as a live-formula Excel workbook) and annuity longevity risk. Reports the backtest the model failed. | [live](https://nguyenmaudung.github.io/life-mortality-profit-testing/) · [code](https://github.com/nguyenmaudung/life-mortality-profit-testing) |
+| **📈&nbsp;Yield&nbsp;curve&nbsp;ALM** | Bootstraps U.S. Treasury curves (2022–2026), immunizes a liability against rate shocks and stress-tests it; a retrieval helper answers from computed numbers and cited sources. | [live](https://nguyenmaudung.github.io/actuarial-alm-yield-curve-copilot/) · [code](https://github.com/nguyenmaudung/actuarial-alm-yield-curve-copilot) |
+| **📊&nbsp;FinHub&nbsp;Tracker** | Plans U.S. college costs from abroad: an application-year budget, then a four-year funding model stress-tested on simulated markets to size the extra margin needed for 90% confidence. | [live](https://nguyenmaudung.github.io/finhub-tracker/) · [code](https://github.com/nguyenmaudung/finhub-tracker) · [the math](https://github.com/nguyenmaudung/finhub-tracker/blob/main/DERIVATION.md) |
 | **🧮&nbsp;MathForge** | SAT/AP math practice around a diagnose → practice → review loop, with worked solutions and a Digital-SAT-style mock test. Mastery estimates borrow from actuarial credibility theory. | [live](https://mathforge-blush.vercel.app) · [code](https://github.com/nguyenmaudung/mathforge) · [method](https://mathforge-blush.vercel.app/method) |
 | **⠿&nbsp;BrailleGuard&nbsp;AI** | AI-JAM US 2026: **9th of 840 entries** from 41 countries, **Silver Award (Healthcare)**. My idea; I led a team of three, building with AI tools. Checks Braille on medicine packaging; unreadable photos go to human review. MVP with a simulated inference engine. | [code](https://github.com/nguyenmaudung/braille-ai-jam-2026) |
 
 **Building now:** auto-insurance pure premium (GLM & Tweedie, French motor data) · Schedule P loss
-reserving warehouse (chain ladder, Mack, bootstrap, hindsight backtest) · Treasury yield-curve ALM
-(bootstrapping, duration, immunization).
+reserving warehouse (chain ladder, Mack, bootstrap, hindsight backtest).
 
 ## 🧾 How I build with AI
 
-On the three projects above: real question → decide what "right" means → AI writes it → I run it and
-send it back → check against hand-worked answers → write down what went wrong.
+On FinHub, MathForge and BrailleGuard: real question → decide what "right" means → AI writes it → I
+run it and send it back → check against hand-worked answers → write down what went wrong. The two
+newest projects (mortality and ALM) were written by AI assistants and checked by automated tests;
+each repository says so.
 
 > I use AI the way an actuary uses a model: as a tool whose output is checked, not trusted.
 
