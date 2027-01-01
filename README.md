@@ -21,9 +21,9 @@ questions into models that can be checked.
 
 | | What it does | Links |
 |---|---|---|
-| **📊 FinHub Tracker** | Plans U.S. college costs from abroad: an application-year budget, then a four-year funding model stress-tested on simulated markets to size the extra margin needed for 90% confidence. | [live](https://finhubtracker-maudung.vercel.app) · [code](https://github.com/nguyenmaudung/finhub-tracker) · [the math](https://github.com/nguyenmaudung/finhub-tracker/blob/main/DERIVATION.md) |
-| **🧮 MathForge** | SAT/AP math practice around a diagnose → practice → review loop, with worked solutions and a Digital-SAT-style mock test. Mastery estimates borrow from actuarial credibility theory. | [live](https://mathforge-blush.vercel.app) · [code](https://github.com/nguyenmaudung/mathforge) · [method](https://mathforge-blush.vercel.app/method) |
-| **⠿ BrailleGuard AI** | AI-JAM US 2026: **9th of 840 entries** from 41 countries, **Silver Award (Healthcare)**. My idea; I led a team of three, building with AI tools. Checks Braille on medicine packaging; unreadable photos go to human review. MVP with a simulated inference engine. | [code](https://github.com/nguyenmaudung/braille-ai-jam-2026) |
+| **📊&nbsp;FinHub&nbsp;Tracker** | Plans U.S. college costs from abroad: an application-year budget, then a four-year funding model stress-tested on simulated markets to size the extra margin needed for 90% confidence. | [live](https://finhubtracker-maudung.vercel.app) · [code](https://github.com/nguyenmaudung/finhub-tracker) · [the math](https://github.com/nguyenmaudung/finhub-tracker/blob/main/DERIVATION.md) |
+| **🧮&nbsp;MathForge** | SAT/AP math practice around a diagnose → practice → review loop, with worked solutions and a Digital-SAT-style mock test. Mastery estimates borrow from actuarial credibility theory. | [live](https://mathforge-blush.vercel.app) · [code](https://github.com/nguyenmaudung/mathforge) · [method](https://mathforge-blush.vercel.app/method) |
+| **⠿&nbsp;BrailleGuard&nbsp;AI** | AI-JAM US 2026: **9th of 840 entries** from 41 countries, **Silver Award (Healthcare)**. My idea; I led a team of three, building with AI tools. Checks Braille on medicine packaging; unreadable photos go to human review. MVP with a simulated inference engine. | [code](https://github.com/nguyenmaudung/braille-ai-jam-2026) |
 
 **Building now:** auto-insurance pure premium (GLM & Tweedie, French motor data) · Schedule P loss
 reserving warehouse (chain ladder, Mack, bootstrap, hindsight backtest) · Treasury yield-curve ALM
