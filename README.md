@@ -21,11 +21,12 @@ questions into models that can be checked.
 
 | | What it does | Links |
 |---|---|---|
-| **🧬&nbsp;Life&nbsp;mortality&nbsp;&amp;&nbsp;profit&nbsp;test** | Lee–Carter projection on U.S. life tables 1997–2023: premiums, reserves, a term-insurance profit test (also as a live-formula Excel workbook) and annuity longevity risk. Reports the backtest the model failed. | [live](https://nguyenmaudung.github.io/life-mortality-profit-testing/) · [code](https://github.com/nguyenmaudung/life-mortality-profit-testing) |
-| **📈&nbsp;Yield&nbsp;curve&nbsp;ALM** | Bootstraps U.S. Treasury curves (2022–2026), immunizes a liability against rate shocks and stress-tests it; a retrieval helper answers from computed numbers and cited sources. | [live](https://nguyenmaudung.github.io/actuarial-alm-yield-curve-copilot/) · [code](https://github.com/nguyenmaudung/actuarial-alm-yield-curve-copilot) |
+| **🧬&nbsp;Life&nbsp;mortality&nbsp;&amp;&nbsp;profit&nbsp;test** | Lee–Carter projection on U.S. life tables 1997–2023: premiums, reserves, a term-insurance profit test (also as a live-formula Excel workbook) and annuity longevity risk. Reports the backtest the model failed. | [app](https://nguyenmaudung-life-mortality.streamlit.app) · [in browser](https://nguyenmaudung.github.io/life-mortality-profit-testing/) · [code](https://github.com/nguyenmaudung/life-mortality-profit-testing) |
+| **🎲&nbsp;Risk&nbsp;&amp;&nbsp;ruin&nbsp;lab** | Annual loss of a motor book from 26,444 real claim amounts: heavy Pareto tail, reinsurance (excess of loss, quota share, stop-loss), capital and ruin probability. Shows how much of the capital figure is assumption. | [app](https://nguyenmaudung-risk-ruin.streamlit.app) · [in browser](https://nguyenmaudung.github.io/collective-risk-ruin-lab/) · [code](https://github.com/nguyenmaudung/collective-risk-ruin-lab) |
+| **📈&nbsp;Yield&nbsp;curve&nbsp;ALM** | Bootstraps U.S. Treasury curves (2022–2026), immunizes a liability against rate shocks and stress-tests it; a retrieval helper answers from computed numbers and cited sources. | [app](https://nguyenmaudung-treasury-alm.streamlit.app) · [in browser](https://nguyenmaudung.github.io/actuarial-alm-yield-curve-copilot/) · [code](https://github.com/nguyenmaudung/actuarial-alm-yield-curve-copilot) |
 | **📊&nbsp;FinHub&nbsp;Tracker** | Plans U.S. college costs from abroad: an application-year budget, then a four-year funding model stress-tested on simulated markets to size the extra margin needed for 90% confidence. | [live](https://nguyenmaudung.github.io/finhub-tracker/) · [code](https://github.com/nguyenmaudung/finhub-tracker) · [the math](https://github.com/nguyenmaudung/finhub-tracker/blob/main/DERIVATION.md) |
 | **🧮&nbsp;MathForge** | SAT/AP math practice around a diagnose → practice → review loop, with worked solutions and a Digital-SAT-style mock test. Mastery estimates borrow from actuarial credibility theory. | [live](https://mathforge-blush.vercel.app) · [code](https://github.com/nguyenmaudung/mathforge) · [method](https://mathforge-blush.vercel.app/method) |
-| **⠿&nbsp;BrailleGuard&nbsp;AI** | AI-JAM US 2026: **9th of 840 entries** from 41 countries, **Silver Award (Healthcare)**. My idea; I led a team of three, building with AI tools. Checks Braille on medicine packaging; unreadable photos go to human review. MVP with a simulated inference engine. | [code](https://github.com/nguyenmaudung/braille-ai-jam-2026) |
+| **⠿&nbsp;BrailleGuard&nbsp;AI** | AI-JAM US 2026: **9th of 840 entries** from 41 countries, **Silver Award (Healthcare)**. My idea; I led a team of three, building with AI tools. Checks Braille on medicine packaging; unreadable photos go to human review. MVP with a simulated inference engine. | [app](https://nguyenmaudung-brailleguard.streamlit.app) · [code](https://github.com/nguyenmaudung/braille-ai-jam-2026) |
 
 **Building now:** auto-insurance pure premium (GLM & Tweedie, French motor data) · Schedule P loss
 reserving warehouse (chain ladder, Mack, bootstrap, hindsight backtest).
@@ -33,9 +34,9 @@ reserving warehouse (chain ladder, Mack, bootstrap, hindsight backtest).
 ## 🧾 How I build with AI
 
 On FinHub, MathForge and BrailleGuard: real question → decide what "right" means → AI writes it → I
-run it and send it back → check against hand-worked answers → write down what went wrong. The two
-newest projects (mortality and ALM) were written by AI assistants and checked by automated tests;
-each repository says so.
+run it and send it back → check against hand-worked answers → write down what went wrong. The three
+newest projects (mortality, risk and ruin, ALM) were written by AI assistants and checked by
+automated tests; each repository says so.
 
 > I use AI the way an actuary uses a model: as a tool whose output is checked, not trusted.
 
