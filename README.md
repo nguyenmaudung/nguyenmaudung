@@ -32,6 +32,20 @@ Built with AI coding assistants; [how I check the work](#-how-i-build-with-ai) i
 <p><a href="https://nguyenmaudung-life-mortality.streamlit.app">live app</a> · <a href="https://nguyenmaudung.github.io/life-mortality-profit-testing/">browser version</a> · <a href="https://github.com/nguyenmaudung/life-mortality-profit-testing">code</a> · <a href="https://github.com/nguyenmaudung/life-mortality-profit-testing/blob/main/reports/profit_test.xlsx">Excel workbook</a></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://nguyenmaudung-motor-pricing.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/pricing.jpg" width="100%" alt="🚗 Motor insurance pricing: chart"/></a>
+<h3>🚗 Motor insurance pricing</h3>
+<p>Frequency × severity GLM, Tweedie GLM and gradient boosting on 678,013 French motor policies, compared on held-out policies. Reports that large claims leave them short: the GLM predicts only 0.75 of the test sample's total claim cost.</p>
+<p><a href="https://nguyenmaudung-motor-pricing.streamlit.app">live app</a> · <a href="https://github.com/nguyenmaudung/auto-claims-pure-premium-glm-tweedie">code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nguyenmaudung-loss-reserving.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/reserving.jpg" width="100%" alt="📒 Loss reserving backtest: chart"/></a>
+<h3>📒 Loss reserving backtest</h3>
+<p>U.S. Schedule P filings in a DuckDB warehouse: chain ladder, Mack, Bornhuetter–Ferguson and bootstrap using only what was known at the end of 2007, scored against later payments (commercial auto -12.0%, private passenger -0.4%).</p>
+<p><a href="https://nguyenmaudung-loss-reserving.streamlit.app">live app</a> · <a href="https://github.com/nguyenmaudung/schedule-p-loss-reserving-warehouse">code</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://nguyenmaudung-risk-ruin.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/risk.jpg" width="100%" alt="Risk & ruin lab: chart"/></a>
 <h3>🎲 Risk & ruin lab</h3>
 <p>Annual loss of a motor book from 26,444 real claim amounts: heavy Pareto tail, reinsurance (excess of loss, quota share, stop-loss), capital and ruin probability. Shows how much of the capital figure is assumption.</p>
@@ -68,15 +82,13 @@ Built with AI coding assistants; [how I check the work](#-how-i-build-with-ai) i
 </tr>
 </table>
 
-**Building now:** auto-insurance pure premium (GLM & Tweedie, French motor data) · Schedule P loss
-reserving warehouse (chain ladder, Mack, bootstrap, hindsight backtest).
-
 ## 🧾 How I build with AI
 
 On FinHub, MathForge and BrailleGuard: real question → decide what "right" means → AI writes it → I
-run it and send it back → check against hand-worked answers → write down what went wrong. The three
-newest projects (mortality, risk and ruin, ALM) were written by AI assistants and checked by
-automated tests; each repository says so.
+run it and send it back → check against hand-worked answers → write down what went wrong. The five
+actuarial projects (mortality, pricing, reserving, risk and ruin, ALM) were written by AI
+assistants and checked by automated tests and AI audits; each repository says so, and no
+credentialed actuary has reviewed them.
 
 > I use AI the way an actuary uses a model: as a tool whose output is checked, not trusted.
 
