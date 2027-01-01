@@ -5,6 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/SOA_Exam_P-passed_Nov_2026_(preliminary)-2ea44f?style=flat-square" alt="SOA Exam P passed, preliminary"/>
   <img src="https://img.shields.io/badge/next-Exam_FM-0e75b6?style=flat-square" alt="Next exam: FM"/>
+  <a href="https://nguyenmaudung.github.io/"><img src="https://img.shields.io/badge/portfolio-nguyenmaudung.github.io-1f4e79?style=flat-square" alt="Portfolio site"/></a>
   <a href="https://www.linkedin.com/in/dung-mau-nguyen"><img src="https://img.shields.io/badge/LinkedIn-dung--mau--nguyen-0A66C2?style=flat-square" alt="LinkedIn"/></a>
   <a href="mailto:nguyenmaudung79@gmail.com"><img src="https://img.shields.io/badge/email-nguyenmaudung79%40gmail.com-EA4335?style=flat-square" alt="Email"/></a>
 </p>
