@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Nguyen Mau Dung: actuarial science and data analytics, class of 2027"/>
+  <img src="assets/banner.svg" width="100%" alt="Nguyen Mau Dung: actuarial science and data analytics, applying for Fall 2027"/>
 </p>
 
 <p align="center">
@@ -20,19 +20,21 @@ questions into models that can be checked.
 
 ## 🚀 Projects
 
+Built with AI coding assistants; [how I check the work](#-how-i-build-with-ai) is below.
+
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://nguyenmaudung-life-mortality.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/life.jpg" width="100%" alt="Life mortality & profit test: chart"/></a>
 <h3>🧬 Life mortality & profit test</h3>
 <p>Lee–Carter projection on U.S. life tables 1997–2023: premiums, reserves, a term-insurance profit test (also as a live-formula Excel workbook) and annuity longevity risk. Reports the backtest the model failed.</p>
-<p><a href="https://nguyenmaudung-life-mortality.streamlit.app">app</a> · <a href="https://nguyenmaudung.github.io/life-mortality-profit-testing/">in browser</a> · <a href="https://github.com/nguyenmaudung/life-mortality-profit-testing">code</a></p>
+<p><a href="https://nguyenmaudung-life-mortality.streamlit.app">live app</a> · <a href="https://nguyenmaudung.github.io/life-mortality-profit-testing/">browser version</a> · <a href="https://github.com/nguyenmaudung/life-mortality-profit-testing">code</a> · <a href="https://github.com/nguyenmaudung/life-mortality-profit-testing/blob/main/reports/profit_test.xlsx">Excel workbook</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://nguyenmaudung-risk-ruin.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/risk.jpg" width="100%" alt="Risk & ruin lab: chart"/></a>
 <h3>🎲 Risk & ruin lab</h3>
 <p>Annual loss of a motor book from 26,444 real claim amounts: heavy Pareto tail, reinsurance (excess of loss, quota share, stop-loss), capital and ruin probability. Shows how much of the capital figure is assumption.</p>
-<p><a href="https://nguyenmaudung-risk-ruin.streamlit.app">app</a> · <a href="https://nguyenmaudung.github.io/collective-risk-ruin-lab/">in browser</a> · <a href="https://github.com/nguyenmaudung/collective-risk-ruin-lab">code</a></p>
+<p><a href="https://nguyenmaudung-risk-ruin.streamlit.app">live app</a> · <a href="https://nguyenmaudung.github.io/collective-risk-ruin-lab/">browser version</a> · <a href="https://github.com/nguyenmaudung/collective-risk-ruin-lab">code</a></p>
 </td>
 </tr>
 <tr>
@@ -40,7 +42,7 @@ questions into models that can be checked.
 <a href="https://nguyenmaudung-treasury-alm.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/alm.jpg" width="100%" alt="Yield curve ALM: chart"/></a>
 <h3>📈 Yield curve ALM</h3>
 <p>Bootstraps U.S. Treasury curves (2022–2026), immunizes a liability, compares that with cash-flow matching and stress-tests it; a retrieval helper answers from computed numbers and cited sources.</p>
-<p><a href="https://nguyenmaudung-treasury-alm.streamlit.app">app</a> · <a href="https://nguyenmaudung.github.io/actuarial-alm-yield-curve-copilot/">in browser</a> · <a href="https://github.com/nguyenmaudung/actuarial-alm-yield-curve-copilot">code</a></p>
+<p><a href="https://nguyenmaudung-treasury-alm.streamlit.app">live app</a> · <a href="https://nguyenmaudung.github.io/actuarial-alm-yield-curve-copilot/">browser version</a> · <a href="https://github.com/nguyenmaudung/actuarial-alm-yield-curve-copilot">code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://nguyenmaudung.github.io/finhub-tracker/"><img src="https://nguyenmaudung.github.io/assets/img/finhub.jpg" width="100%" alt="FinHub Tracker: chart"/></a>
@@ -60,7 +62,7 @@ questions into models that can be checked.
 <a href="https://nguyenmaudung-brailleguard.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/brailleguard.jpg" width="100%" alt="BrailleGuard AI: chart"/></a>
 <h3>⠿ BrailleGuard AI</h3>
 <p>AI-JAM US 2026: <b>9th of 840 entries</b> from 41 countries, <b>Silver Award (Healthcare)</b>. My idea; I led a team of three, building with AI tools. A prototype for checking the braille on medicine boxes. MVP with simulated inference: there is no trained model yet, and uploaded photos are never passed automatically.</p>
-<p><a href="https://nguyenmaudung-brailleguard.streamlit.app">app</a> · <a href="https://github.com/nguyenmaudung/braille-ai-jam-2026">code</a></p>
+<p><a href="https://nguyenmaudung-brailleguard.streamlit.app">live app</a> · <a href="https://github.com/nguyenmaudung/braille-ai-jam-2026">code</a></p>
 </td>
 </tr>
 </table>
@@ -95,8 +97,9 @@ automated tests; each repository says so.
 (exams May 2027)
 
 **Used in projects:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)

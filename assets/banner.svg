@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Nguyen Mau Dung, actuarial science and data analytics, class of 2027">
-  <title>Nguyen Mau Dung: actuarial science and data analytics, class of 2027</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Nguyen Mau Dung, actuarial science and data analytics, applying for Fall 2027">
+  <title>Nguyen Mau Dung: actuarial science and data analytics, applying for Fall 2027</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a1628"/>
@@ -27,12 +27,12 @@
 
   <path class="curve" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round"
         d="M56 284 C 150 283, 190 246, 300 244 S 470 262, 560 252 S 690 238, 740 226"/>
-  <text x="56" y="262" font-size="12" fill="#6f8db0">term structure</text>
+  <text x="56" y="262" font-size="14" fill="#9ec0e6">term structure</text>
 
   <!-- run-off triangle: accident years (rows) by development (columns) -->
   <g transform="translate(846 52)">
-    <text x="0" y="-12" font-size="12" fill="#6f8db0">development →</text>
-    <text transform="translate(-14 108) rotate(-90)" font-size="12" fill="#6f8db0" text-anchor="middle">accident year →</text>
+    <text x="0" y="-12" font-size="14" fill="#9ec0e6">development →</text>
+    <text transform="translate(-14 108) rotate(-90)" font-size="14" fill="#9ec0e6" text-anchor="middle">accident year →</text>
     <!-- observed cells, revealed one calendar diagonal at a time -->
     <g fill="#2ea8ff">
       <g class="cell" style="animation-delay:0.10s"><rect x="0" y="0" width="32" height="32" rx="5" fill-opacity="0.95"/></g>
