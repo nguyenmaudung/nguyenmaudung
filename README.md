@@ -14,75 +14,75 @@ I'm **Dung (Daniel)**, a senior at Vinschool Central Park in Ho Chi Minh City, a
 **actuarial science and data analytics** in the U.S. from Fall 2027. I like turning uncertain money
 questions into models that can be checked.
 
-- 🎲 Passed **SOA Exam P** on 4 Nov 2026 (preliminary result)
-- 💼 Data Analyst Intern (part-time) at **EON TECH**, since Dec 2026: onboarding in Python, Office tools and AI/RAG workflows
-- 🧾 Earlier: audit intern at Global Auditing (2026), volunteer data analyst at VoteGuard International (2026), accounting data intern at GACC (2025)
-- 🏀 Basketball captain: MVP, National Youth & University Championship; VBA U16 3×3 national champion
+- Passed **SOA Exam P** on 4 Nov 2026 (preliminary result)
+- Data Analyst Intern (part-time) at **EON TECH**, since Dec 2026: onboarding in Python, Office tools and AI/RAG workflows
+- Earlier: audit intern at Global Auditing (2026), volunteer data analyst at VoteGuard International (2026), accounting data intern at GACC (2025)
+- Basketball captain: MVP, National Youth & University Championship; VBA U16 3×3 national champion
 
-## 🚀 Projects
+## Projects
 
-Built with AI coding assistants; [how I check the work](#-how-i-build-with-ai) is below.
+Built with AI coding assistants; [how I check the work](#how-i-build-with-ai) is below.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://nguyenmaudung-life-mortality.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/life.jpg" width="100%" alt="Life mortality & profit test: chart"/></a>
-<h3>🧬 Life mortality & profit test</h3>
+<a href="https://nguyenmaudung-life-mortality.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/covers/life.jpg" width="100%" alt="Life mortality & profit test: chart"/></a>
+<h3>Life mortality & profit test</h3>
 <p>Lee–Carter projection on U.S. life tables 1997–2023: premiums, reserves, a term-insurance profit test (also as a live-formula Excel workbook) and annuity longevity risk. Reports the backtest the model failed.</p>
 <p><a href="https://nguyenmaudung-life-mortality.streamlit.app">live app</a> · <a href="https://nguyenmaudung.github.io/life-mortality-profit-testing/">browser version</a> · <a href="https://github.com/nguyenmaudung/life-mortality-profit-testing">code</a> · <a href="https://github.com/nguyenmaudung/life-mortality-profit-testing/blob/main/reports/profit_test.xlsx">Excel workbook</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://nguyenmaudung-motor-pricing.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/pricing.jpg" width="100%" alt="🚗 Motor insurance pricing: chart"/></a>
-<h3>🚗 Motor insurance pricing</h3>
+<a href="https://nguyenmaudung-motor-pricing.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/covers/pricing.jpg" width="100%" alt="Motor insurance pricing: chart"/></a>
+<h3>Motor insurance pricing</h3>
 <p>Frequency × severity GLM, Tweedie GLM and gradient boosting on 678,013 French motor policies, compared on held-out policies. Reports that large claims leave them short: even with its large-claim loading, the GLM predicts only 0.75 of the test sample's total claim cost.</p>
 <p><a href="https://nguyenmaudung-motor-pricing.streamlit.app">live app</a> · <a href="https://github.com/nguyenmaudung/auto-claims-pure-premium-glm-tweedie">code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://nguyenmaudung-loss-reserving.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/reserving.jpg" width="100%" alt="📒 Loss reserving backtest: chart"/></a>
-<h3>📒 Loss reserving backtest</h3>
+<a href="https://nguyenmaudung-loss-reserving.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/covers/reserving.jpg" width="100%" alt="Loss reserving backtest: chart"/></a>
+<h3>Loss reserving backtest</h3>
 <p>U.S. Schedule P filings in a DuckDB warehouse: chain ladder, Mack, Bornhuetter–Ferguson and bootstrap using only what was known at the end of 2007, scored against later payments (commercial auto -12.0%, private passenger -0.4%).</p>
 <p><a href="https://nguyenmaudung-loss-reserving.streamlit.app">live app</a> · <a href="https://github.com/nguyenmaudung/schedule-p-loss-reserving-warehouse">code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://nguyenmaudung-risk-ruin.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/risk.jpg" width="100%" alt="Risk & ruin lab: chart"/></a>
-<h3>🎲 Risk & ruin lab</h3>
+<a href="https://nguyenmaudung-risk-ruin.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/covers/risk.jpg" width="100%" alt="Risk & ruin lab: chart"/></a>
+<h3>Risk & ruin lab</h3>
 <p>Annual loss of a motor book from 26,444 real claim amounts: heavy Pareto tail, reinsurance (excess of loss, quota share, stop-loss), capital and ruin probability. Shows how much of the capital figure is assumption.</p>
 <p><a href="https://nguyenmaudung-risk-ruin.streamlit.app">live app</a> · <a href="https://nguyenmaudung.github.io/collective-risk-ruin-lab/">browser version</a> · <a href="https://github.com/nguyenmaudung/collective-risk-ruin-lab">code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://nguyenmaudung-treasury-alm.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/alm.jpg" width="100%" alt="Yield curve ALM: chart"/></a>
-<h3>📈 Yield curve ALM</h3>
+<a href="https://nguyenmaudung-treasury-alm.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/covers/alm.jpg" width="100%" alt="Yield curve ALM: chart"/></a>
+<h3>Yield curve ALM</h3>
 <p>Bootstraps U.S. Treasury curves (2022–2026), immunizes a liability, compares that with cash-flow matching and stress-tests it; a retrieval helper answers from computed numbers and cited sources.</p>
 <p><a href="https://nguyenmaudung-treasury-alm.streamlit.app">live app</a> · <a href="https://nguyenmaudung.github.io/actuarial-alm-yield-curve-copilot/">browser version</a> · <a href="https://github.com/nguyenmaudung/actuarial-alm-yield-curve-copilot">code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://nguyenmaudung.github.io/finhub-tracker/"><img src="https://nguyenmaudung.github.io/assets/img/finhub.jpg" width="100%" alt="FinHub Tracker: chart"/></a>
-<h3>📊 FinHub Tracker</h3>
+<a href="https://nguyenmaudung.github.io/finhub-tracker/"><img src="https://nguyenmaudung.github.io/assets/covers/finhub.jpg" width="100%" alt="FinHub Tracker: chart"/></a>
+<h3>FinHub Tracker</h3>
 <p>Plans U.S. college costs from abroad: an application-year budget, then a four-year funding model stress-tested on simulated markets to size the extra margin needed for 90% confidence.</p>
 <p><a href="https://nguyenmaudung.github.io/finhub-tracker/">live</a> · <a href="https://github.com/nguyenmaudung/finhub-tracker">code</a> · <a href="https://github.com/nguyenmaudung/finhub-tracker/blob/main/DERIVATION.md">the math</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://mathforge-blush.vercel.app"><img src="https://nguyenmaudung.github.io/assets/img/mathforge.jpg" width="100%" alt="MathForge: chart"/></a>
-<h3>🧮 MathForge</h3>
+<a href="https://mathforge-blush.vercel.app"><img src="https://nguyenmaudung.github.io/assets/covers/mathforge.jpg" width="100%" alt="MathForge: a curve and its tangent on graph paper"/></a>
+<h3>MathForge</h3>
 <p>SAT/AP math practice around a diagnose → practice → review loop, with worked solutions and a Digital-SAT-style mock test. Mastery estimates borrow from actuarial credibility theory.</p>
 <p><a href="https://mathforge-blush.vercel.app">live</a> · <a href="https://github.com/nguyenmaudung/mathforge">code</a> · <a href="https://mathforge-blush.vercel.app/method">method</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://nguyenmaudung-brailleguard.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/brailleguard.jpg" width="100%" alt="BrailleGuard AI: chart"/></a>
-<h3>⠿ BrailleGuard AI</h3>
+<a href="https://nguyenmaudung-brailleguard.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/covers/brailleguard.jpg" width="100%" alt="BrailleGuard: paracetamol in braille with one missing dot"/></a>
+<h3>BrailleGuard AI</h3>
 <p>AI-JAM US 2026: <b>9th of 840 entries</b> from 41 countries, <b>Silver Award (Healthcare)</b>. My idea; I led a team of three, building with AI tools. A prototype for checking the braille on medicine boxes. MVP with simulated inference: there is no trained model yet, and uploaded photos are never passed automatically.</p>
 <p><a href="https://nguyenmaudung-brailleguard.streamlit.app">live app</a> · <a href="https://github.com/nguyenmaudung/braille-ai-jam-2026">code</a></p>
 </td>
 </tr>
 </table>
 
-## 🧾 How I build with AI
+## How I build with AI
 
 On FinHub, MathForge and BrailleGuard: real question → decide what "right" means → AI writes it → I
 run it and send it back → check against hand-worked answers → write down what went wrong. The five
@@ -104,7 +104,7 @@ credentialed actuary has reviewed them.
 
 </details>
 
-## 🛠️ Toolkit
+## Toolkit
 
 **Math:** probability (Exam P) · calculus · statistics · AP Calculus BC, Statistics, Micro and Macro
 (exams May 2027)
