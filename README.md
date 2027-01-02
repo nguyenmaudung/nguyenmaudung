@@ -34,7 +34,7 @@ Built with AI coding assistants; [how I check the work](#-how-i-build-with-ai) i
 <td width="50%" valign="top">
 <a href="https://nguyenmaudung-motor-pricing.streamlit.app"><img src="https://nguyenmaudung.github.io/assets/img/pricing.jpg" width="100%" alt="🚗 Motor insurance pricing: chart"/></a>
 <h3>🚗 Motor insurance pricing</h3>
-<p>Frequency × severity GLM, Tweedie GLM and gradient boosting on 678,013 French motor policies, compared on held-out policies. Reports that large claims leave them short: the GLM predicts only 0.75 of the test sample's total claim cost.</p>
+<p>Frequency × severity GLM, Tweedie GLM and gradient boosting on 678,013 French motor policies, compared on held-out policies. Reports that large claims leave them short: even with its large-claim loading, the GLM predicts only 0.75 of the test sample's total claim cost.</p>
 <p><a href="https://nguyenmaudung-motor-pricing.streamlit.app">live app</a> · <a href="https://github.com/nguyenmaudung/auto-claims-pure-premium-glm-tweedie">code</a></p>
 </td>
 </tr>
