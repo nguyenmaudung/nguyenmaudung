@@ -1,14 +1,6 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Nguyen Mau Dung: actuarial science and data analytics, applying for Fall 2027"/>
-</p>
+<img src="assets/banner.webp" width="100%" alt="Five pictures from the projects: palms in a typhoon, a sorting rack filled like a loss triangle, a car park with one empty bay, candles in equal steps, slips on a bill spike"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SOA_Exam_P-passed_Nov_2026_(preliminary)-2ea44f?style=flat-square" alt="SOA Exam P passed, preliminary"/>
-  <img src="https://img.shields.io/badge/SOA_Exam_FM-February_2027-0e75b6?style=flat-square" alt="SOA Exam FM in February 2027"/>
-  <a href="https://nguyenmaudung.github.io/"><img src="https://img.shields.io/badge/portfolio-nguyenmaudung.github.io-1f4e79?style=flat-square" alt="Portfolio site"/></a>
-  <a href="https://www.linkedin.com/in/dung-mau-nguyen"><img src="https://img.shields.io/badge/LinkedIn-dung--mau--nguyen-0A66C2?style=flat-square" alt="LinkedIn"/></a>
-  <a href="mailto:nguyenmaudung79@gmail.com"><img src="https://img.shields.io/badge/email-nguyenmaudung79%40gmail.com-EA4335?style=flat-square" alt="Email"/></a>
-</p>
+[Portfolio](https://nguyenmaudung.github.io/) · [LinkedIn](https://www.linkedin.com/in/dung-mau-nguyen) · [Email](mailto:nguyenmaudung79@gmail.com)
 
 I'm **Dung (Daniel)**, a senior at Vinschool Central Park in Ho Chi Minh City, applying to study
 **actuarial science and data analytics** in the U.S. from Fall 2027. I like turning uncertain money
@@ -132,11 +124,4 @@ each repository says so, and no accountant or credentialed actuary has reviewed 
 **Math:** probability (Exam P) · calculus · statistics · AP Calculus BC, Statistics, Micro and Macro
 (exams May 2027)
 
-**Used in projects:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+**Used in projects:** Python, SQL (PostgreSQL, DuckDB), Excel, TypeScript, React, Next.js, Streamlit, Git and CI
