@@ -15,8 +15,6 @@ I'm **Dung (Daniel)**, a senior at Vinschool Central Park in Ho Chi Minh City, a
 questions into models that can be checked.
 
 - Passed **SOA Exam P** on 4 Nov 2026 (preliminary result)
-- Data Analyst Intern (part-time) at **EON TECH**, since Dec 2026: onboarding in Python, Office tools and AI/RAG workflows
-- Earlier: audit intern at Global Auditing (2026), volunteer data analyst at VoteGuard International (2026), accounting data intern at GACC (2025)
 - Basketball captain: MVP, National Youth & University Championship; VBA U16 3×3 national champion
 
 ## Projects
